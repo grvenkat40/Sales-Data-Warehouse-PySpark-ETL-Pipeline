@@ -21,6 +21,7 @@ Raw CSV Data
 
 ## 📂 Dataset Description
 
+[Source Dataset on Kaggle](https://www.kaggle.com/datasets/cemeraan/3a-superstore)
 Source data includes:
 - Customers (100K+ records, semicolon-separated)
 - Orders (10M+ records)
